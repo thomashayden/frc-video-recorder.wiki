@@ -34,3 +34,11 @@ Extract the files of the archive to `LivestreamRecordingKit/livestreamer`
 Download the zip from [here](https://handbrake.fr/downloads2.php)
 
 Make sure HandBrakeCLI.exe is in the same directory as splitter.jar
+
+## VLC
+
+### On Ubuntu:
+`sudo apt install vlc`
+
+### Windows:
+Download VLC from [here](https://www.videolan.org/vlc/index.html)
