@@ -16,3 +16,13 @@ See [here](http://docs.livestreamer.io/install.html#linux-and-bsd-packages)
 Download the zip archive from [here](http://docs.livestreamer.io/install.html#windows-binaries)
 
 Extract the files of the archive to `LivestreamRecordingKit/livestreamer`
+
+## HandBrake
+
+### On Ubuntu:
+`sudo apt install handbrake`
+
+### Windows:
+Download the zip from [here](https://handbrake.fr/downloads2.php)
+
+Make sure HandBrakeCLI.exe is in the same directory as splitter.jar
